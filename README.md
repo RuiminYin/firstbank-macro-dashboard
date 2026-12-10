@@ -1,6 +1,6 @@
 # Team 5 dashboard shell
 
-**Live page:** [WashU Olin - First Bank Practicum](https://jian-chen998.github.io/team5-macro-dashboard/)
+**Live page:** [WashU Olin - First Bank Practicum](https://washu-olin-firstbank.github.io/)
 
 Open `dashboard.html` in any browser. No install needed.
 
